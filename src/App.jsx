@@ -8,7 +8,7 @@ function App() {
   const [count, setCount] = useState(0)
 
   return (
-    <h1>Indie Horror Catalog</h1>
+    <h1 className="text-3xl font-bold text-red-500">Indie Horror Catalog</h1>
   )
 }
 
